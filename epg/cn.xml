@@ -1360,6 +1360,9 @@
   <channel id="凤凰香港">
     <display-name lang="zh">凤凰香港</display-name>
   </channel>
+  <channel id="凤凰电影">
+    <display-name lang="zh">凤凰电影</display-name>
+  </channel>
   <channel id="香港卫视">
     <display-name lang="zh">香港卫视</display-name>
   </channel>
@@ -78996,6 +78999,87 @@
   </programme>
   <programme start="20270102230000 +0800" stop="20270102233000 +0800" channel="凤凰香港">
     <title lang="zh">皇牌大放送</title>
+  </programme>
+  <programme start="20270101000000 +0800" stop="20270101014000 +0800" channel="凤凰电影">
+    <title lang="zh">窒命地</title>
+  </programme>
+  <programme start="20270101014000 +0800" stop="20270101032500 +0800" channel="凤凰电影">
+    <title lang="zh">公审弗里茨·鲍尔</title>
+  </programme>
+  <programme start="20270101032500 +0800" stop="20270101052000 +0800" channel="凤凰电影">
+    <title lang="zh">决命13分钟</title>
+  </programme>
+  <programme start="20270101052000 +0800" stop="20270101070000 +0800" channel="凤凰电影">
+    <title lang="zh">热血丧男</title>
+  </programme>
+  <programme start="20270101070000 +0800" stop="20270101085500 +0800" channel="凤凰电影">
+    <title lang="zh">幸福魔天伦</title>
+  </programme>
+  <programme start="20270101085500 +0800" stop="20270101105500 +0800" channel="凤凰电影">
+    <title lang="zh">超越潜能</title>
+  </programme>
+  <programme start="20270101105500 +0800" stop="20270101124500 +0800" channel="凤凰电影">
+    <title lang="zh">索尔之子</title>
+  </programme>
+  <programme start="20270101124500 +0800" stop="20270101141500 +0800" channel="凤凰电影">
+    <title lang="zh">环球电影大观：粉色月亮</title>
+  </programme>
+  <programme start="20270101141500 +0800" stop="20270101162000 +0800" channel="凤凰电影">
+    <title lang="zh">雾地异煞</title>
+  </programme>
+  <programme start="20270101162000 +0800" stop="20270101175000 +0800" channel="凤凰电影">
+    <title lang="zh">爱的就是你</title>
+  </programme>
+  <programme start="20270101175000 +0800" stop="20270101194000 +0800" channel="凤凰电影">
+    <title lang="zh">变种侵略</title>
+  </programme>
+  <programme start="20270101194000 +0800" stop="20270101211500 +0800" channel="凤凰电影">
+    <title lang="zh">盲点</title>
+  </programme>
+  <programme start="20270101211500 +0800" stop="20270101230500 +0800" channel="凤凰电影">
+    <title lang="zh">好莱坞影院：堕落天使</title>
+  </programme>
+  <programme start="20270101230500 +0800" stop="20270102004000 +0800" channel="凤凰电影">
+    <title lang="zh">寰宇国际影院：真心无戾</title>
+  </programme>
+  <programme start="20270102004000 +0800" stop="20270102021000 +0800" channel="凤凰电影">
+    <title lang="zh">中间时代</title>
+  </programme>
+  <programme start="20270102021000 +0800" stop="20270102034500 +0800" channel="凤凰电影">
+    <title lang="zh">图腾</title>
+  </programme>
+  <programme start="20270102034500 +0800" stop="20270102051500 +0800" channel="凤凰电影">
+    <title lang="zh">在巴士站等到黎明</title>
+  </programme>
+  <programme start="20270102051500 +0800" stop="20270102070000 +0800" channel="凤凰电影">
+    <title lang="zh">大眼睛奇缘</title>
+  </programme>
+  <programme start="20270102070000 +0800" stop="20270102084000 +0800" channel="凤凰电影">
+    <title lang="zh">惠子，凝视</title>
+  </programme>
+  <programme start="20270102084000 +0800" stop="20270102114000 +0800" channel="凤凰电影">
+    <title lang="zh">现代启示录：最终版</title>
+  </programme>
+  <programme start="20270102114000 +0800" stop="20270102134000 +0800" channel="凤凰电影">
+    <title lang="zh">环球电影大观：海伦</title>
+  </programme>
+  <programme start="20270102134000 +0800" stop="20270102152500 +0800" channel="凤凰电影">
+    <title lang="zh">你是亚美子</title>
+  </programme>
+  <programme start="20270102152500 +0800" stop="20270102172500 +0800" channel="凤凰电影">
+    <title lang="zh">乞力马扎罗的雪</title>
+  </programme>
+  <programme start="20270102172500 +0800" stop="20270102191500 +0800" channel="凤凰电影">
+    <title lang="zh">堕落天使</title>
+  </programme>
+  <programme start="20270102191500 +0800" stop="20270102211500 +0800" channel="凤凰电影">
+    <title lang="zh">地球毁灭密码</title>
+  </programme>
+  <programme start="20270102211500 +0800" stop="20270102224500 +0800" channel="凤凰电影">
+    <title lang="zh">经典影院：三十九级台阶</title>
+  </programme>
+  <programme start="20270102224500 +0800" stop="20270103004000 +0800" channel="凤凰电影">
+    <title lang="zh">寰宇国际影院：十二号之夜</title>
   </programme>
   <programme start="20270101001100 +0800" stop="20270101003900 +0800" channel="香港卫视">
     <title lang="zh">映像</title>
